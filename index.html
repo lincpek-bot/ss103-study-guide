@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SS103 Final Exam Prediction</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #1a1a1a;
+    color: #e0e0e0;
+    font-family: 'Inter', -apple-system, sans-serif;
+    font-size: 11px;
+    line-height: 1.5;
+    padding: 40px 48px;
+  }
+
+  h1 {
+    font-size: 28px;
+    font-weight: 800;
+    color: #a8d5a2;
+    margin-bottom: 4px;
+    letter-spacing: -0.5px;
+  }
+
+  .subtitle {
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 24px;
+    border-bottom: 2px solid #333;
+    padding-bottom: 12px;
+  }
+
+  h2 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #a8d5a2;
+    margin-top: 28px;
+    margin-bottom: 10px;
+    padding-bottom: 4px;
+    border-bottom: 1px solid #333;
+  }
+
+  h3 {
+    font-size: 13px;
+    font-weight: 600;
+    color: #c8e6c5;
+    margin-top: 16px;
+    margin-bottom: 6px;
+  }
+
+  h4 {
+    font-size: 11.5px;
+    font-weight: 600;
+    color: #d0d0d0;
+    margin-top: 10px;
+    margin-bottom: 4px;
+  }
+
+  .exam-box {
+    background: #222;
+    border: 1px solid #444;
+    border-left: 4px solid #a8d5a2;
+    padding: 14px 16px;
+    margin: 12px 0;
+    border-radius: 4px;
+  }
+
+  .exam-box strong { color: #a8d5a2; }
+
+  .warning-box {
+    background: #2a2210;
+    border: 1px solid #665520;
+    border-left: 4px solid #e6b800;
+    padding: 12px 16px;
+    margin: 12px 0;
+    border-radius: 4px;
+  }
+
+  .warning-box strong { color: #e6b800; }
+
+  .id-card {
+    background: #222;
+    border: 1px solid #333;
+    padding: 12px 14px;
+    margin: 8px 0;
+    border-radius: 4px;
+    page-break-inside: avoid;
+  }
+
+  .id-card .term {
+    font-weight: 700;
+    color: #a8d5a2;
+    font-size: 12px;
+    margin-bottom: 4px;
+  }
+
+  .id-card .lecture {
+    font-size: 10px;
+    color: #888;
+    margin-bottom: 6px;
+  }
+
+  .id-card p { margin-bottom: 4px; }
+
+  .essay-block {
+    background: #1e2620;
+    border: 1px solid #3a4a3a;
+    padding: 14px 16px;
+    margin: 10px 0;
+    border-radius: 4px;
+    page-break-inside: avoid;
+  }
+
+  .essay-block .prompt-label {
+    font-weight: 700;
+    color: #a8d5a2;
+    font-size: 13px;
+    margin-bottom: 6px;
+  }
+
+  .essay-block .prompt-text {
+    color: #bbb;
+    font-size: 10.5px;
+    margin-bottom: 10px;
+    font-style: italic;
+  }
+
+  ul, ol {
+    margin-left: 18px;
+    margin-bottom: 6px;
+  }
+
+  li { margin-bottom: 3px; }
+
+  .mc-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin: 8px 0;
+  }
+
+  .mc-item {
+    background: #222;
+    border: 1px solid #333;
+    padding: 8px 10px;
+    border-radius: 4px;
+    font-size: 10.5px;
+  }
+
+  .mc-item .q { color: #ccc; margin-bottom: 3px; }
+  .mc-item .a { color: #a8d5a2; font-weight: 600; }
+
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 8px 0;
+    font-size: 10.5px;
+  }
+
+  th {
+    background: #2a2a2a;
+    color: #a8d5a2;
+    padding: 6px 8px;
+    text-align: left;
+    border: 1px solid #444;
+    font-weight: 600;
+  }
+
+  td {
+    padding: 5px 8px;
+    border: 1px solid #333;
+    vertical-align: top;
+  }
+
+  .highlight { color: #a8d5a2; font-weight: 600; }
+  .tag {
+    display: inline-block;
+    background: #2a3a2a;
+    color: #a8d5a2;
+    padding: 1px 6px;
+    border-radius: 3px;
+    font-size: 9px;
+    font-weight: 600;
+    margin-right: 4px;
+  }
+
+  .prediction {
+    display: inline-block;
+    background: #3a2a10;
+    color: #e6b800;
+    padding: 1px 6px;
+    border-radius: 3px;
+    font-size: 9px;
+    font-weight: 700;
+    margin-left: 4px;
+  }
+
+  .page-break { page-break-before: always; }
+
+  .footer {
+    margin-top: 32px;
+    padding-top: 12px;
+    border-top: 1px solid #333;
+    color: #555;
+    font-size: 9px;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+<h1>SS103 Final Exam — Prediction & Study Guide</h1>
+<div class="subtitle">Friday, May 8, 2026 &bull; 12:00 PM &bull; EPC 207 &bull; 80 minutes &bull; Closed book &bull; Bring a pen</div>
+
+<div class="exam-box">
+  <strong>EXAM FORMAT</strong><br>
+  <strong>Part I</strong> — 20 MC / True-False / Fill-in-the-Blank questions <span class="highlight">(20 pts)</span><br>
+  <strong>Part II</strong> — 6 ID terms given, write 4 paragraphs (4-6 sentences each) <span class="highlight">(40 pts)</span><br>
+  <strong>Part III</strong> — 1 essay prompt (multi-paragraph) <span class="highlight">(40 pts)</span><br>
+  Material from <strong>second half of course only</strong> — lectures, readings, podcasts, videos
+</div>
+
+<div class="warning-box">
+  <strong>TIME STRATEGY:</strong> Part I = 12 min (36 sec/question) &bull; Part II = 28 min (7 min per ID) &bull; Part III = 35 min &bull; Review = 5 min
+</div>
+
+<!-- ==================== PART I ==================== -->
+<h2>PART I — Multiple Choice / True-False / Fill-in-the-Blank (20 pts)</h2>
+<p>20 questions from lectures + readings + podcasts + videos. Here are the highest-probability questions based on course material:</p>
+
+<div class="mc-grid">
+  <div class="mc-item">
+    <div class="q">Hobbes believed all humans were inherently:</div>
+    <div class="a">Selfish and evil ("nasty, brutish, short")</div>
+  </div>
+  <div class="mc-item">
+    <div class="q">Which form of government did Locke prefer?</div>
+    <div class="a">Representative democracy (consent of governed)</div>
+  </div>
+  <div class="mc-item">
+    <div class="q">Voltaire's stance on religion:</div>
+    <div class="a">Deism — God set the world in motion then retreated</div>
+  </div>
+  <div class="mc-item">
+    <div class="q">Adam Smith is associated with:</div>
+    <div class="a">Free trade / invisible hand / laissez-faire</div>
+  </div>
+  <div class="mc-item">
+    <div class="q">According to Locke, all men:</div>
+    <div class="a">Have the right to life, liberty, and property</div>
+  </div>
+  <div class="mc-item">
+    <div class="q">The "invisible hand" was coined by:</div>
+    <div class="a">Adam Smith (Wealth of Nations, 1776)</div>
+  </div>
+  <div class="mc-item">
+    <div class="q">Classical liberals believed government's primary purpose:</div>
+    <div class="a">To protect private property</div>
+  </div>
+  <div class="mc-item">
+    <div class="q">Montesquieu's "Spirit of Laws" focuses on:</div>
+    <div class="a">Division/separation of powers in government</div>
+  </div>
+  <div class="mc-item">
+    <div class="q">Marx claimed history was defined by:</div>
+    <div class="a">Class struggles (bourgeoisie vs. proletariat)</div>
+  </div>
+  <div class="mc-item">
+    <div class="q">The fundamental goal of communism per Marx:</div>
+    <div class="a">Abolition of private property (means of production)</div>
+  </div>
+  <div class="mc-item">
+    <div class="q">First country to adopt communism:</div>
+    <div class="a">Russia (ironic — Marx predicted industrialized nations)</div>
+  </div>
+  <div class="mc-item">
+    <div class="q">Communist revolutions triumphed only in:</div>
+    <div class="a">Heavily agricultural societies (not industrial ones)</div>
+  </div>
+  <div class="mc-item">
+    <div class="q">Locke argued in the state of nature, man was born:</div>
+    <div class="a">Free</div>
+  </div>
+  <div class="mc-item">
+    <div class="q">US Declaration of Independence is a product of:</div>
+    <div class="a">Classical Liberalism</div>
+  </div>
+  <div class="mc-item">
+    <div class="q">Romanticism changed the Enlightenment by emphasizing:</div>
+    <div class="a">Emotion over reason</div>
+  </div>
+  <div class="mc-item">
+    <div class="q">Weber's "ideal type" means:</div>
+    <div class="a">An analytical model, NOT "ideal/perfect"</div>
+  </div>
+  <div class="mc-item">
+    <div class="q">NOT a foundational principle of the Enlightenment:</div>
+    <div class="a">Relativism (Rationalism, Individualism, Skepticism were)</div>
+  </div>
+  <div class="mc-item">
+    <div class="q">Article 3 of the Declaration of Rights of Man:</div>
+    <div class="a">Sovereignty resides in the nation (NOT the king)</div>
+  </div>
+  <div class="mc-item">
+    <div class="q">Fichte's Addresses to the German Nation (1807-08):</div>
+    <div class="a">Language = national identity; cultural nationalism</div>
+  </div>
+  <div class="mc-item">
+    <div class="q">Benedict Anderson's "Imagined Communities" — "imagined" means:</div>
+    <div class="a">Socially constructed, NOT "false" or "fictional"</div>
+  </div>
+</div>
+
+<h3>Fill-in-the-Blank Predictions</h3>
+<div class="mc-grid">
+  <div class="mc-item">
+    <div class="q">The liberal "holy trinity" of institutions:</div>
+    <div class="a">Press, Parliament, and Market</div>
+  </div>
+  <div class="mc-item">
+    <div class="q">Anderson's 4 characteristics of the nation:</div>
+    <div class="a">Imagined, Sovereign, Limited, Community</div>
+  </div>
+  <div class="mc-item">
+    <div class="q">Marx's term for the ruling/ownership class:</div>
+    <div class="a">Bourgeoisie</div>
+  </div>
+  <div class="mc-item">
+    <div class="q">Marx's term for the working class:</div>
+    <div class="a">Proletariat</div>
+  </div>
+  <div class="mc-item">
+    <div class="q">Weber's three types of authority:</div>
+    <div class="a">Traditional, Charismatic, Legal-rational</div>
+  </div>
+  <div class="mc-item">
+    <div class="q">The German concept for "spirit of the people":</div>
+    <div class="a">Volksgeist</div>
+  </div>
+</div>
+
+<!-- ==================== PART II ==================== -->
+<div class="page-break"></div>
+<h2>PART II — Identification Terms (40 pts)</h2>
+<p>16 possible terms. 6 will appear on exam. You write 4. Each should be 4-6 sentences: <strong>define it, explain context, state its significance for the course.</strong></p>
+
+<div class="warning-box">
+  <strong>STRATEGY:</strong> Prep 8-10 terms well. Each answer = (1) What is it? (2) When/where? (3) Who? (4) Why does it matter for the course themes? Always connect to the bigger picture: Enlightenment, power, modernity.
+</div>
+
+<div class="id-card">
+  <div class="term">1. The Diggers <span class="prediction">HIGH</span></div>
+  <div class="lecture">Lecture: Natural Rights & Critique of Power (Mar 6)</div>
+  <p><strong>What:</strong> A radical group during the English Civil War (1649-50) led by Gerrard Winstanley who occupied common land and attempted to farm it collectively. They rejected private property, arguing the earth was a "common treasury" for all.</p>
+  <p><strong>Significance:</strong> They represent an early challenge to the idea that private property is a natural right — a position later central to Locke's political theory. While Locke argued property was natural, the Diggers saw it as theft from the commons. This tension between property-as-right and property-as-exploitation runs through the entire second half of the course, from Locke to Smith to Marx. The Diggers anticipate Marx's critique of private property by nearly 200 years.</p>
+</div>
+
+<div class="id-card">
+  <div class="term">2. The Old Regime <span class="prediction">HIGH</span></div>
+  <div class="lecture">Lecture: The French Revolution (Mar 27 & 30)</div>
+  <p><strong>What:</strong> The political and social system of France before the Revolution of 1789. Characterized by: absolute monarchy, the three estates (clergy, nobility, commoners), feudal privileges, and no representation for the vast majority.</p>
+  <p><strong>Significance:</strong> The term "ancien régime" was coined by revolutionaries to mark a clear break — everything before 1789 was old/illegitimate, everything after was new/legitimate. The Old Regime represents the traditional authority structure (crown + church) that the Enlightenment critiqued and the Revolution destroyed. Understanding the Old Regime is essential for understanding what the Revolution was against: hereditary privilege, legal inequality, and power not derived from the consent of the governed.</p>
+</div>
+
+<div class="id-card">
+  <div class="term">3. Principia Mathematica <span class="prediction">MEDIUM</span></div>
+  <div class="lecture">Lecture: The New Science (Feb 27) / Science in the 18th Century (Mar 16)</div>
+  <p><strong>What:</strong> Isaac Newton's masterwork (1687), full title <em>Philosophiae Naturalis Principia Mathematica</em>. Laid out the laws of motion and universal gravitation, demonstrating that the physical world operates according to discoverable mathematical laws.</p>
+  <p><strong>Significance:</strong> The Principia is foundational to the Enlightenment because it proved that human reason could unlock the laws governing nature. If the physical world was governed by universal laws discoverable through reason, then perhaps the social, political, and economic worlds were too. This inspired Locke (natural rights), Smith (invisible hand as economic law), and Voltaire (who popularized Newton in France). Newton's method — observation, reason, universal law — became the model for Enlightenment thinking across all domains.</p>
+</div>
+
+<div class="id-card">
+  <div class="term">4. "The industrious and the rational" <span class="prediction">HIGH</span></div>
+  <div class="lecture">Lecture: Natural Rights & Critique of Power (Mar 6) — Locke</div>
+  <p><strong>What:</strong> A phrase from John Locke's <em>Second Treatise of Government</em> (Ch. V on Property). Locke argues that God gave the earth to "the industrious and the rational" — those who labor upon land and improve it thereby earn legitimate ownership of it.</p>
+  <p><strong>Significance:</strong> This phrase encapsulates Locke's labor theory of property: ownership arises from mixing one's labor with nature. It justifies private property as a natural right and implicitly excludes those deemed "idle" — which, in context, meant indigenous peoples in the Americas and other colonized groups. Locke's phrasing naturalizes European colonial expansion: if natives don't cultivate the land "rationally," Europeans who do have a greater claim. This connects directly to the course's exploration of how Enlightenment universalism coexisted with empire and slavery.</p>
+</div>
+
+<div class="id-card">
+  <div class="term">5. "The principle of all sovereignty rests essentially in the nation" <span class="prediction">HIGH</span></div>
+  <div class="lecture">Lecture: The French Revolution (Mar 27 & 30)</div>
+  <p><strong>What:</strong> Article 3 of the Declaration of the Rights of Man and of the Citizen (August 26, 1789). States that no body or individual can exercise authority that does not come from the nation.</p>
+  <p><strong>Significance:</strong> This is the foundational statement of popular sovereignty — the idea that political legitimacy comes from the nation (the people), not from God or hereditary right. It destroys the theoretical basis of absolute monarchy. The king, clergy, and nobility have no inherent right to rule; power must originate from and serve the nation. This principle directly influenced nationalism (the nation as sovereign), the Napoleonic spread of revolutionary ideals, and later critiques (Who is included in "the nation"? What about women, colonies, the poor?).</p>
+</div>
+
+<div class="id-card">
+  <div class="term">6. Lady Wortley Montagu <span class="prediction">MEDIUM</span></div>
+  <div class="lecture">Lecture: Science in the 18th Century (Mar 16)</div>
+  <p><strong>What:</strong> Mary Wortley Montagu (1689-1762), English aristocrat and writer who traveled to the Ottoman Empire as wife of the British ambassador. She observed the practice of variolation (inoculation against smallpox) in Turkey and championed its introduction in England, challenging the European medical establishment.</p>
+  <p><strong>Significance:</strong> She represents the Enlightenment ideal of knowledge gained through observation and cross-cultural exchange, challenging the assumption that Europe was the sole source of scientific progress. Her advocacy for Ottoman medical practices shows that useful knowledge flowed in multiple directions — not just from Europe outward. She also highlights the limits of the Enlightenment's own institutions: the male-dominated medical establishment initially resisted her because she was a woman and because the knowledge came from a non-European source.</p>
+</div>
+
+<div class="page-break"></div>
+
+<div class="id-card">
+  <div class="term">7. "The disenchantment of the world" <span class="prediction">VERY HIGH</span></div>
+  <div class="lecture">Lecture: Rationalization & the "Disenchantment of the World" (Apr 27) — Weber</div>
+  <p><strong>What:</strong> Max Weber's concept describing the process by which modern societies replace magical, spiritual, and religious explanations of the world with rational, scientific, and bureaucratic ones. As rationalization advances, the world loses its "enchantment" — its mystery, spiritual meaning, and sense of wonder.</p>
+  <p><strong>Significance:</strong> Weber saw this as the defining trajectory of modernity: rationalization makes society more efficient and predictable but also strips life of meaning and purpose. The "iron cage" of rationality traps modern people in systems of bureaucratic control. Unlike Marx, who believed revolution could solve modernity's problems, Weber saw no escape — rationalization would continue regardless of economic system. This connects to the factory (rational production) and bureaucracy (rational administration), both of which are "dehumanizing" precisely because they are so rationally organized. This term directly relates to Essay Prompt C.</p>
+</div>
+
+<div class="id-card">
+  <div class="term">8. "Arise, children of the Fatherland" <span class="prediction">HIGH</span></div>
+  <div class="lecture">Lecture: Nationalism (Apr 22 & 24)</div>
+  <p><strong>What:</strong> The opening line of "La Marseillaise," the anthem of the French Revolution (1792) and later the national anthem of France. Written by Claude Joseph Rouget de Lisle.</p>
+  <p><strong>Significance:</strong> The song encodes key nationalist ideas: the nation as family ("children of the fatherland" = kinship bond), the call to collective action, and the justification of violence to defend the community ("let impure blood water our furrows"). "Fatherland" uses family language to describe the political community — aligning with Anderson's notion of the nation as an imagined kinship bond. The Marseillaise shows how French nationalism was born from the Revolution: citizens (not subjects) united by shared political identity, willing to kill and die for the nation. It connects to the political/civic model of nationalism that contrasts with German cultural nationalism.</p>
+</div>
+
+<div class="id-card">
+  <div class="term">9. Harewood House <span class="prediction">MEDIUM</span></div>
+  <div class="lecture">Lecture: Slavery and Race in the 18th Century (Mar 23) / "Bottles in the Basement" podcast</div>
+  <p><strong>What:</strong> An English country estate in Yorkshire, built 1759-1771 by Edwin Lascelles using wealth generated from sugar plantations in Barbados and Jamaica worked by enslaved Africans. One of the finest examples of Georgian architecture in England.</p>
+  <p><strong>Significance:</strong> Harewood House is a physical monument to the connection between Enlightenment-era British "civilization" and Atlantic slavery. The refined culture of the English aristocracy — art, architecture, music, polite society — was materially funded by slave labor. This connects to the "Bottles in the Basement" podcast and the Barbados Mercury assignment: what looks like a "heritage" artifact is actually a slavery artifact. Harewood shows that slavery was not marginal to the Enlightenment — it was woven into the material foundations of European high culture.</p>
+</div>
+
+<div class="id-card">
+  <div class="term">10. Market thinking <span class="prediction">HIGH</span></div>
+  <div class="lecture">Lecture: Commerce & Public Opinion in the 18th Century (Mar 20) — Adam Smith</div>
+  <p><strong>What:</strong> The mode of reasoning that treats economic exchange and competition as natural human behavior. Rooted in Adam Smith's argument that humans have a "natural propensity to truck, barter, and exchange" and that free markets, guided by the "invisible hand," produce the best outcomes for society.</p>
+  <p><strong>Significance:</strong> Market thinking is central to classical liberalism and represents one of the Enlightenment's most powerful ideas: that self-interest, channeled through competition, creates public good. The market becomes one of the liberal "holy trinity" of institutions (press, parliament, market). Marx's critique targets exactly this: what liberals call "natural" market behavior is actually a system of exploitation where the bourgeoisie extracts surplus value from workers. The tension between market thinking as liberation vs. market thinking as ideology is one of the course's central debates.</p>
+</div>
+
+<div class="id-card">
+  <div class="term">11. "The court of public opinion" <span class="prediction">HIGH</span></div>
+  <div class="lecture">Lecture: Commerce & Public Opinion in the 18th Century (Mar 20)</div>
+  <p><strong>What:</strong> An 18th-century concept describing the emergence of a new form of authority: the informed judgment of the reading public, expressed through newspapers, pamphlets, coffeehouses, and salons. Public opinion becomes a "court" that judges governments, policies, and ideas — a power independent of king, church, or aristocracy.</p>
+  <p><strong>Significance:</strong> This represents a fundamentally new source of political legitimacy. Before the 18th century, authority came from tradition (crown, church). The "court of public opinion" means authority now comes from below — from the rational judgment of informed citizens. This is enabled by print capitalism (Anderson) and the press (liberal holy trinity). Napoleon understood this: he fed battlefield reports to Paris newspapers before reporting to his government. The concept connects press → public opinion → political legitimacy → nationalism (the nation's voice).</p>
+</div>
+
+<div class="id-card">
+  <div class="term">12. Alienation <span class="prediction">VERY HIGH</span></div>
+  <div class="lecture">Lecture: Marx's Critique of Liberalism (Apr 13)</div>
+  <p><strong>What:</strong> Marx's concept describing what happens to workers under capitalism. Workers are alienated from: (1) the product of their labor (they don't own what they make), (2) the process of labor (repetitive, meaningless tasks), (3) their fellow workers (competition replaces solidarity), and (4) their own human nature (creativity and self-expression are crushed).</p>
+  <p><strong>Significance:</strong> Alienation is Marx's answer to the liberal claim that capitalism makes people free. Liberals say the market liberates; Marx says it dehumanizes. The division of labor, which Smith celebrated for increasing productivity, is precisely what alienates workers — breaking complex human activity into mindless repetition. Alienation connects directly to Weber's "disenchantment" and the factory's dehumanizing effects (Essay Prompt C). It also connects to Essay Prompt B: Marx argues that what liberals call "freedom" (private property, division of labor) is actually the machinery of exploitation.</p>
+</div>
+
+<div class="page-break"></div>
+
+<div class="id-card">
+  <div class="term">13. "Bureaucracy develops the more perfectly the more it is 'dehumanized'" <span class="prediction">VERY HIGH</span></div>
+  <div class="lecture">Lecture: Rationalization & the "Disenchantment of the World" (Apr 27) — Weber</div>
+  <p><strong>What:</strong> A quote from Max Weber describing the paradox at the heart of modern bureaucracy: bureaucracy becomes more efficient and "perfect" precisely by eliminating personal feelings, individual judgment, and human relationships from decision-making. Rules replace discretion; procedure replaces personality.</p>
+  <p><strong>Significance:</strong> This captures Weber's central argument about modernity: rational organization and dehumanization are not contradictions — they are the same process. Bureaucracy's 6 characteristics (fixed division of labor, hierarchy, formal rules, impersonality, merit-based recruitment, career orientation) all work by removing the human element. This makes bureaucracy efficient but also creates the "iron cage" — people become cogs in a machine they cannot escape. Directly relevant to Essay Prompt C, which asks about the contradiction of rational organization and dehumanization in modern institutions.</p>
+</div>
+
+<div class="id-card">
+  <div class="term">14. Press, parliament, and market <span class="prediction">HIGH</span></div>
+  <div class="lecture">Lecture: Foundations of Classical Liberalism (Apr 10)</div>
+  <p><strong>What:</strong> The three core institutions of classical liberalism — the liberal "holy trinity." The press provides free flow of ideas; parliament provides representative government; the market provides efficient economic exchange. All three are built on the principle of competition.</p>
+  <p><strong>Significance:</strong> These three institutions embody the liberal vision of progress: competition in ideas (press), competition in politics (parliament), and competition in economics (market) together produce the best possible society. Liberalism claims these institutions are universal — they work everywhere, for everyone. Both socialism and nationalism challenge this: Marx argues the market exploits workers and parliament serves bourgeois interests; nationalism rejects universalism entirely, insisting that the nation is limited and exclusive. Understanding these as liberalism's core institutions helps distinguish it from the other two "isms."</p>
+</div>
+
+<div class="id-card">
+  <div class="term">15. "The propensity to truck, barter, and exchange one thing for another" <span class="prediction">MEDIUM</span></div>
+  <div class="lecture">Lecture: Commerce & Public Opinion (Mar 20) — Adam Smith</div>
+  <p><strong>What:</strong> A phrase from Adam Smith's <em>Wealth of Nations</em> (1776) arguing that trade and exchange are natural human behaviors — not invented by society but inherent in human nature. Smith used this to argue that free markets are the natural state of human economic activity.</p>
+  <p><strong>Significance:</strong> By making market behavior "natural," Smith provides the intellectual foundation for laissez-faire economics: if markets are natural, government interference is unnatural and counterproductive. This is the bedrock of market thinking and classical liberalism. Marx directly attacked this: he argued human nature is not fixed but shaped by economic systems. What Smith calls "natural" is actually a historically specific set of capitalist behaviors. This debate — is market behavior natural or constructed? — is central to the liberal vs. socialist conflict in Essay Prompt B.</p>
+</div>
+
+<div class="id-card">
+  <div class="term">16. What Is the Third Estate? <span class="prediction">HIGH</span></div>
+  <div class="lecture">Lecture: The French Revolution (Mar 27 & 30)</div>
+  <p><strong>What:</strong> A pamphlet by Abbé Sieyès published in January 1789, just before the French Revolution. The Third Estate = the commoners (97% of the population). Sieyès argued: "What is the Third Estate? Everything. What has it been in the political order? Nothing. What does it ask? To become something."</p>
+  <p><strong>Significance:</strong> This pamphlet articulated the revolutionary argument that the nation IS the Third Estate — the productive members of society — and that the first two estates (clergy, nobility) are parasites who contribute nothing. It directly supports Article 3 of the Declaration of Rights: sovereignty belongs to the nation, and the nation = the common people, not the privileged orders. Sieyès also frames the nobility as "foreigners" (descended from Frankish invaders) who have no rightful place in France — directly relevant to Essay Prompt A on the concept of "foreigners" in revolutionary discourse.</p>
+</div>
+
+<!-- ==================== PART III ==================== -->
+<div class="page-break"></div>
+<h2>PART III — Essay Prompts (40 pts)</h2>
+<p>One of these three prompts will appear. You must write a multi-paragraph essay using material from lectures, discussions, and <strong>at least two course readings</strong>.</p>
+
+<div class="essay-block">
+  <div class="prompt-label">PROMPT A — The "Foreigner" in Revolutionary Discourse <span class="prediction">HIGH PROBABILITY</span></div>
+  <div class="prompt-text">Examine how the category of "foreigner" has been used in discussions of power since the French Revolution. How was it used in 1789? How did it expand? Where else in European society do we see it applied?</div>
+
+  <h4>Model Outline:</h4>
+  <p><strong>Thesis:</strong> The category of "foreigner" became one of the most powerful political weapons of the modern era — initially used to delegitimize the Old Regime aristocracy, it expanded to target internal enemies of the Revolution, and ultimately became the foundational logic of German cultural nationalism.</p>
+
+  <p><strong>Paragraph 1 — Initial use (1789):</strong></p>
+  <ul>
+    <li>Sieyès, <em>What Is the Third Estate?</em> — argued the French nobility were descendants of Frankish (Germanic) invaders; therefore they were "foreigners" with no rightful authority over the true French nation (the Third Estate)</li>
+    <li>Declaration of the Rights of Man, Art. 3 — sovereignty belongs to the nation, not to "foreign" elites</li>
+    <li>The Old Regime's power structure = foreign rule imposed on the real nation</li>
+  </ul>
+
+  <p><strong>Paragraph 2 — Expansion during the Revolution:</strong></p>
+  <ul>
+    <li>As the Revolution radicalized, "foreigner" expanded: the king himself became a "foreigner" — a traitor to the nation (The Carmagnole: "Louis was a traitor")</li>
+    <li>Anyone who opposed the Revolution could be labeled "foreign" — internal enemies, moderates, aristocratic sympathizers</li>
+    <li>The Terror: being called a "foreigner" = death sentence</li>
+    <li>La Marseillaise: "impure blood" = foreigners/enemies who pollute the nation</li>
+  </ul>
+
+  <p><strong>Paragraph 3 — German nationalism (outside France):</strong></p>
+  <ul>
+    <li>Fichte, <em>Addresses to the German Nation</em> (1808): Napoleon is the ultimate "foreigner" — French occupation proves that outsiders have no place ruling Germans</li>
+    <li>"What is the German Fatherland?" song: "blind hatred for foreign tracks" — every Frenchman is an enemy</li>
+    <li>Cultural nationalism defines foreignness by language: if you don't speak German, you don't belong</li>
+    <li>Irony: the French Revolution's own concept of the "foreigner" was turned against France itself</li>
+  </ul>
+
+  <p><strong>Readings to cite:</strong> Sieyès (<em>Third Estate</em>), Declaration of the Rights of Man, Fichte (Addresses). Supplement with Marseillaise/Carmagnole from lecture.</p>
+</div>
+
+<div class="essay-block">
+  <div class="prompt-label">PROMPT B — Marx vs. Liberalism on Property & Division of Labor <span class="prediction">HIGH PROBABILITY</span></div>
+  <div class="prompt-text">Discuss how 19th-century liberalism and Marx/Engels treat private property and the division of labor. How did liberals see these as "natural"? How did Marx connect them to exploitation and alienation?</div>
+
+  <h4>Model Outline:</h4>
+  <p><strong>Thesis:</strong> What liberals celebrated as the natural foundations of a free and prosperous society — private property and the division of labor — Marx and Engels exposed as the mechanisms through which the bourgeoisie exploits the proletariat and alienates workers from their own humanity.</p>
+
+  <p><strong>Paragraph 1 — Liberal view of private property:</strong></p>
+  <ul>
+    <li>Locke, <em>Second Treatise</em>: property is a natural right, created when people mix their labor with nature ("the industrious and the rational")</li>
+    <li>Smith, <em>Wealth of Nations</em>: private property incentivizes productive behavior; protecting it is government's primary purpose</li>
+    <li>Declaration of Rights of Man, Art. 17: property is "inviolable and sacred"</li>
+    <li>Liberals treat private property as the basis of freedom and civilization</li>
+  </ul>
+
+  <p><strong>Paragraph 2 — Liberal view of division of labor:</strong></p>
+  <ul>
+    <li>Smith's pin factory example: dividing production into specialized tasks massively increases output</li>
+    <li>Division of labor = natural extension of the "propensity to truck, barter, and exchange"</li>
+    <li>Specialization makes everyone more productive → more wealth → progress for all</li>
+    <li>Both property and division of labor presented as "natural laws" that benefit everyone</li>
+  </ul>
+
+  <p><strong>Paragraph 3 — Marx's critique of private property:</strong></p>
+  <ul>
+    <li><em>Communist Manifesto</em>: private property (of the means of production) = the basis of exploitation, not freedom</li>
+    <li>Workers own nothing but their labor, which they must sell to the bourgeoisie to survive</li>
+    <li>What liberals call "natural" is actually a historically specific arrangement that serves one class</li>
+    <li>Abolition of private property ≠ taking your toothbrush; it means collective ownership of factories, mines, land</li>
+  </ul>
+
+  <p><strong>Paragraph 4 — Marx's critique of division of labor → alienation:</strong></p>
+  <ul>
+    <li>Division of labor doesn't liberate workers — it alienates them (4 types of alienation)</li>
+    <li>Workers separated from their product, the process, each other, and their own nature</li>
+    <li>Smith celebrated increased output; Marx saw dehumanized workers performing repetitive, meaningless tasks</li>
+    <li>The factory is the institution where these contradictions are most visible</li>
+  </ul>
+
+  <p><strong>Readings to cite:</strong> Locke (<em>Second Treatise</em>), Smith (<em>Wealth of Nations</em>), Marx & Engels (<em>Communist Manifesto</em>). Declaration of Rights of Man as supplement.</p>
+</div>
+
+<div class="page-break"></div>
+
+<div class="essay-block">
+  <div class="prompt-label">PROMPT C — Factory & Bureaucracy: Rational Yet Dehumanizing <span class="prediction">HIGH PROBABILITY</span></div>
+  <div class="prompt-text">Explore the contradiction at the heart of modern institutions: factories and bureaucracies are rationally organized but "dehumanizing." What are their goals? How are they organized? How is rational organization dehumanizing?</div>
+
+  <h4>Model Outline:</h4>
+  <p><strong>Thesis:</strong> The factory and bureaucracy represent the triumph of rational organization in modern society — and precisely because they are so rationally organized, they reduce human beings to instruments, stripping work of meaning and workers of autonomy, creating what Weber called the "iron cage" of modernity.</p>
+
+  <p><strong>Paragraph 1 — The factory: goal and organization:</strong></p>
+  <ul>
+    <li>Goal: maximize production of goods at lowest cost</li>
+    <li>Organization: division of labor (Smith's pin factory), standardized tasks, time discipline, wage labor</li>
+    <li>Workers perform single, repetitive operations — massively increases output</li>
+    <li>The factory is rationally designed to extract maximum labor for minimum cost</li>
+  </ul>
+
+  <p><strong>Paragraph 2 — The factory as dehumanizing:</strong></p>
+  <ul>
+    <li>Marx's alienation: workers are separated from the product, the process, each other, and their human nature</li>
+    <li><em>Communist Manifesto</em>: workers become "appendages of the machine"</li>
+    <li>The rational organization of labor destroys the worker's creativity, autonomy, and sense of purpose</li>
+    <li>What is rational for production is irrational for human flourishing</li>
+  </ul>
+
+  <p><strong>Paragraph 3 — Bureaucracy: goal and organization:</strong></p>
+  <ul>
+    <li>Goal: administer complex organizations efficiently, consistently, and impartially</li>
+    <li>Weber's 6 characteristics: fixed division of labor, hierarchy, formal rules, impersonality, merit-based recruitment, career orientation</li>
+    <li>Bureaucracy operates by rules, not personal relationships — ensures consistency and fairness</li>
+    <li>"Bureaucracy develops the more perfectly the more it is 'dehumanized'"</li>
+  </ul>
+
+  <p><strong>Paragraph 4 — Bureaucracy as dehumanizing / Weber's iron cage:</strong></p>
+  <ul>
+    <li>Impersonality means decisions are made without empathy, discretion, or human connection</li>
+    <li>Workers become interchangeable parts — defined by their function, not their individuality</li>
+    <li>The "disenchantment of the world": rationalization strips life of mystery, meaning, spiritual significance</li>
+    <li>Weber's "iron cage" — once rationalization takes hold, there is no escape; even socialist states had massive bureaucracies</li>
+    <li>Key contrast: Marx thought revolution could solve the problem; Weber believed it was permanent</li>
+  </ul>
+
+  <p><strong>Readings to cite:</strong> Marx & Engels (<em>Communist Manifesto</em>), Weber (<em>Bureaucracy</em>), Smith (<em>Wealth of Nations</em> for division of labor context).</p>
+</div>
+
+<!-- ==================== CROSS-TOPIC CONNECTIONS ==================== -->
+<h2>Cross-Topic Connections (High-Value for All Sections)</h2>
+
+<table>
+  <tr>
+    <th>Connection</th>
+    <th>Topics Linked</th>
+    <th>Key Insight</th>
+  </tr>
+  <tr>
+    <td>Enlightenment → Revolution</td>
+    <td>Locke → Declaration of Rights</td>
+    <td>Locke's natural rights theory directly shaped Article 2 (liberty, property, security) and Article 3 (sovereignty in the nation)</td>
+  </tr>
+  <tr>
+    <td>Napoleon exports nationalism</td>
+    <td>French Rev → German nationalism</td>
+    <td>Napoleon spread revolutionary ideals but provoked resistance; Fichte's cultural nationalism was a direct response to French occupation</td>
+  </tr>
+  <tr>
+    <td>Marx critiques liberalism</td>
+    <td>Smith/Locke → Communist Manifesto</td>
+    <td>What liberals call "natural rights" (property, markets) Marx calls ideological weapons of the bourgeoisie</td>
+  </tr>
+  <tr>
+    <td>Weber vs. Marx</td>
+    <td>Alienation → Iron Cage</td>
+    <td>Marx: capitalism is the problem, revolution is the solution. Weber: rationalization is the problem, there IS no solution</td>
+  </tr>
+  <tr>
+    <td>Print → Public → Nation</td>
+    <td>Press → Anderson → Nationalism</td>
+    <td>Print capitalism enabled imagined communities; the press created the "court of public opinion" that replaced traditional authority</td>
+  </tr>
+  <tr>
+    <td>Three Isms competition</td>
+    <td>Liberalism vs. Socialism vs. Nationalism</td>
+    <td>Liberalism & socialism are universal; nationalism is limited. All three compete to fill the authority vacuum left by crown & church</td>
+  </tr>
+</table>
+
+<!-- ==================== LECTURE MAP ==================== -->
+<h2>Second-Half Lectures (What the Final Covers)</h2>
+
+<table>
+  <tr><th>#</th><th>Date</th><th>Topic</th><th>Key Terms on Exam</th></tr>
+  <tr><td>14</td><td>Feb 27</td><td>The New Science</td><td>Principia Mathematica</td></tr>
+  <tr><td>15</td><td>Mar 2</td><td>Centralization of State Power</td><td>—</td></tr>
+  <tr><td>16</td><td>Mar 6</td><td>Natural Rights & Critique of Power</td><td>The Diggers, "the industrious and the rational"</td></tr>
+  <tr><td>17</td><td>Mar 16</td><td>Science in the 18th Century</td><td>Lady Wortley Montagu</td></tr>
+  <tr><td>18</td><td>Mar 20</td><td>Commerce & Public Opinion</td><td>Market thinking, "court of public opinion," "propensity to truck, barter..."</td></tr>
+  <tr><td>19</td><td>Mar 23</td><td>Slavery & Race in the 18th Century</td><td>Harewood House</td></tr>
+  <tr><td>20-21</td><td>Mar 27 & 30</td><td>The French Revolution</td><td>The Old Regime, "sovereignty in the nation," "Arise children...," What Is the Third Estate?</td></tr>
+  <tr><td>22-23</td><td>Apr 3 & 6</td><td>Industrialization</td><td>—</td></tr>
+  <tr><td>24</td><td>Apr 10</td><td>Foundations of Classical Liberalism</td><td>Press, parliament, and market</td></tr>
+  <tr><td>25</td><td>Apr 13</td><td>Marx's Critique of Liberalism</td><td>Alienation</td></tr>
+  <tr><td>26-27</td><td>Apr 22 & 24</td><td>Nationalism</td><td>"Arise, children of the Fatherland"</td></tr>
+  <tr><td>28</td><td>Apr 27</td><td>Rationalization & "Disenchantment"</td><td>"Disenchantment of the world," "bureaucracy...dehumanized"</td></tr>
+</table>
+
+<!-- ==================== STUDY STRATEGY ==================== -->
+<h2>Final Study Strategy</h2>
+
+<div class="exam-box">
+  <strong>PRIORITY ORDER:</strong><br>
+  1. <span class="highlight">Essay prompts</span> — 40% of grade. Outline all three. You only need to write one, but you won't know which.<br>
+  2. <span class="highlight">ID terms</span> — 40% of grade. Drill the top 10. Write practice paragraphs for each.<br>
+  3. <span class="highlight">MC/TF/Fill-in</span> — 20% of grade. Review the grid above. Focus on Locke, Smith, Marx, Weber.<br><br>
+  <strong>PER RATEMYPROFESSOR:</strong> Prof. Marr's exams are fair — if you attended lecture and did the readings, you'll recognize everything. He rewards specific references to course material. <strong>Name-drop the readings</strong> in your essay. Don't be vague — cite specific texts and ideas.
+</div>
+
+<div class="footer">
+  (C) Generated 2026-05-07 &bull; SS103 Spring 2026, Team G &bull; Prof. Scott Marr
+</div>
+
+</body>
+</html>
